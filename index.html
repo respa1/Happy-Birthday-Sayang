@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Untuk Ratih</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Inter:wght@300;400;600&family=Kaushan+Script&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- 1. Loading -->
+  <section class="screen active" id="loading">
+    <div class="blossom pulse">🌸</div>
+    <p class="script-soft">Menyiapkan sesuatu yang spesial untuk mu...</p>
+  </section>
+
+  <!-- 2. Passcode -->
+  <section class="screen" id="lock">
+    <div class="blossom">🌸</div>
+    <div class="lock-card" id="lockCard">
+      <h1>Untuk <span class="name">Ratih</span>, Cintaku</h1>
+      <p>Masukkan kode rahasia kita 🌸</p>
+      <div class="dots" id="dots" aria-live="polite"></div>
+      <div class="keypad" id="keypad">
+        <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+        <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+        <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+        <button data-key="del" aria-label="Hapus">✕</button><button data-key="0">0</button>
+        <button data-key="ok" class="enter" aria-label="Masuk">↵</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Gift -->
+  <section class="screen" id="gift">
+    <p class="script-soft big">Ketuk kotak untuk membukanya 🎁</p>
+    <button class="gift-box" id="giftBox" aria-label="Buka kado">
+      <span class="bow left"></span><span class="bow right"></span>
+      <span class="lid"></span><span class="box"></span><span class="ribbon"></span>
+    </button>
+  </section>
+
+  <!-- 4. Flower burst -->
+  <div id="burst" aria-hidden="true"></div>
+
+  <!-- 5. Main page -->
+  <main id="main" hidden>
+
+    <section class="hero reveal">
+      <p class="eyebrow">🌸 YOUR SPECIAL DAY 🌸</p>
+      <h2 class="title">Happy<span>Birthday</span><em class="name">Ratih</em></h2>
+      <p class="date">11 JANUARY - MOST SPECIAL DAY</p>
+      <button class="pill" id="blowBtn">Tap lilin untuk meniupnya 🎂</button>
+
+      <div class="cake" id="cake">
+        <div class="candles">
+          <button class="candle" aria-label="Tiup lilin"><i></i></button>
+          <button class="candle" aria-label="Tiup lilin"><i></i></button>
+          <button class="candle" aria-label="Tiup lilin"><i></i></button>
+        </div>
+        <div class="tier top"></div>
+        <div class="tier mid"></div>
+        <div class="tier base"></div>
+        <div class="plate"></div>
+      </div>
+
+      <div class="wish">
+        <p>Happy Birthday! <span class="name">Ratih</span> yang istimewa 🎀</p>
+        <small>- DENGAN CINTA YANG TAK PERNAH HABIS -</small>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <p class="label">-A LETTER FOR YOU-</p>
+      <article class="letter">
+        <p class="letter-date">11 JANUARY</p>
+        <h3><span class="name">Ratih</span>-ku tersayang,🌸</h3>
+        <p>"Di hari yang paling istimewa ini, aku ingin kamu tahu bahwa setiap detik bersamamu adalah anugerah yang selalu aku syukuri. Kamu membawa hangat ke dalam hari-hariku – bahkan saat semuanya terasa berat sekalipun."</p>
+        <p>"Senyummu adalah tempat ternyaman yang selalu ingin aku tuju. Cara kamu peduli – dengan ketulusan dan caramu memahami aku – membuat aku ingin terus tumbuh jadi versi terbaik dari diriku."</p>
+        <p>"Terima kasih sudah selalu ada di sisiku – dengan segala ceritamu, sabarmu, dan cinta yang kamu beri tanpa syarat. Kamu adalah rumah paling tenang yang pernah aku temukan."</p>
+        <p class="sign"><b>Dengan segenap cintaku</b><br>Respa Putra</p>
+      </article>
+    </section>
+
+    <section class="reveal">
+      <p class="label">-MY FIRST GIFT-</p>
+      <h2 class="heading">Digital Bouquet</h2>
+      <p class="sub">Setiap bunga menyimpan pesan kecil untukmu</p>
+      <div class="bouquet">
+        <svg viewBox="0 0 300 240" aria-hidden="true">
+          <path d="M150 200L60 70M150 200L105 32M150 200V22M150 200L195 32M150 200L240 70"/>
+        </svg>
+        <button class="bloom" style="--x:20%;--y:29%" data-msg="Kamu selalu bikin hariku lebih hangat.">🌷</button>
+        <button class="bloom" style="--x:35%;--y:13%" data-msg="Terima kasih sudah sabar sama aku.">🌹</button>
+        <button class="bloom" style="--x:50%;--y:9%" data-msg="Senyummu itu favoritku.">🌻</button>
+        <button class="bloom" style="--x:65%;--y:13%" data-msg="Aku bangga sama kamu, selalu.">💐</button>
+        <button class="bloom" style="--x:80%;--y:29%" data-msg="Semoga kita terus tumbuh bersama.">🌸</button>
+        <div class="pot"></div>
+      </div>
+      <p class="quote" id="bloomMsg" aria-live="polite">"Kamu seperti kembang sepatu yang mekar penuh -- selalu cerah, selalu memikat."</p>
+    </section>
+
+    <section class="reveal">
+      <p class="label wide">— A COLLECTION OF MEMORIES —</p>
+      <h2 class="heading">Our Photo Memories</h2>
+      <p class="sub">Setiap gambar menyimpan cerita yang indah</p>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="thanks reveal">
+      <p class="flowers">🌸 🌼 🌷</p>
+      <p class="label wide">— WITH ALL MY HEART —</p>
+      <h2 class="title">Thank You,<i>for everything.</i></h2>
+      <p>"Halaman ini hanyalah cara kecil untuk menunjukkan betapa besar artimu bagiku. Tidak ada kata atau bunga digital yang cukup untuk menggambarkan rasa syukur ini — Tapi aku harap senyummu hari ini sedikit lebih lebar karenanya.</p>
+      <p>"Selamat ulang tahun, <span class="name">Ratih</span>. Semoga tahun ini membawa lebih banyak tawa, lebih banyak cerita, dan lebih banyak alasan untuk bersyukur — sama seperti yang kamu berikan padaku setiap hari."</p>
+    </section>
+  </main>
+
+  <dialog id="viewer"><img alt="Foto kenangan"><p></p></dialog>
+
+  <audio id="music" src="lagu.mp3" loop preload="auto"></audio>
+  <button id="musicBtn" aria-label="Putar atau jeda lagu" hidden>🔇</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
